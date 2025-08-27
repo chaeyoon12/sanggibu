@@ -1,0 +1,21 @@
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+# 학과별 키워드 (샘플)
+keywords = {
+    "인공지능학과": ["머신러닝", "딥러닝", "자연어처리", "로봇공학"],
+    "에너지공학과": ["재생에너지", "탄소중립", "에너지저장", "태양광"],
+    "생명과학과": ["유전자편집", "세포공학", "바이오인포매틱스", "신약개발"]
+}
+
+@app.route("/", methods=["GET", "POST"])
+def index():
+    if request.method == "POST":
+        major = request.form["major"]
+        results = keywords.get(major, ["해당 학과 정보가 아직 없어요 🥺"])
+        return render_template("result.html", major=major, results=results)
+    return render_template("index.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)

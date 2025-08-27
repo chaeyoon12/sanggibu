@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>🎓 귀여운 학과 키워드 검색</title>
+    <style>
+        body {
+            font-family: "Comic Sans MS", "Arial", sans-serif;
+            background-color: #fdf6ff;
+            text-align: center;
+            margin-top: 80px;
+        }
+        h1 {
+            color: #a66bff;
+        }
+        .box {
+            background: #fff;
+            border-radius: 20px;
+            padding: 30px;
+            display: inline-block;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+        }
+        input {
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px solid #a66bff;
+            width: 250px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            background: #a66bff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #9253e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🐝 학과 키워드 검색</h1>
+        <form method="POST">
+            <input type="text" name="major" placeholder="학과를 입력하세요 📝">
+            <br>
+            <button type="submit">검색하기</button>
+        </form>
+    </div>
+</body>
+</html>
